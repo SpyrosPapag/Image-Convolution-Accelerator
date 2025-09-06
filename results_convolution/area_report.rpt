@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : convolution
+Version: T-2022.03-SP5
+Date   : Mon Jun 30 11:26:03 2025
+****************************************
+
+Library(s) Used:
+
+    asap7 (File: /usr/local/eda/synLibs/asap7/7nm/db/asap7.db)
+
+Number of ports:                          167
+Number of nets:                          5285
+Number of cells:                         4972
+Number of combinational cells:           4527
+Number of sequential cells:               445
+Number of macros/black boxes:               0
+Number of buf/inv:                       1124
+Number of references:                      67
+
+Combinational area:               6018.390699
+Buf/Inv area:                      834.442569
+Noncombinational area:            2654.259818
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  8672.650517
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+convolution                       8672.6505    100.0  6018.3907  2654.2598  0.0000  convolution
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 6018.3907  2654.2598  0.0000
+
+1
