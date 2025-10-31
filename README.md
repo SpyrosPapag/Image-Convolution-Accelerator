@@ -13,7 +13,7 @@ The objective is to implement an image convolution accelerator and its testbench
 *	The testbench fills up image_mem with the input image and sends the kernel weights for the convolution.
 *	The accelerator writes the output to out_mem.
 
-After implementation the circuit was synthesized(with Synopsys Design Compiler) and post-synthesis timing simulation was performed.
+After implementation the circuit was synthesized(with Synopsys Design Compiler) and post-synthesis timing simulation was performed(VCS & DVE).
 
 As can be seen, the problem is not strictly defined so the following assumptions were made:
 *	Output image has the same dimensions as input image, so the input image is padded by 1 pixel on all sides and the kernel stride is 1.
